@@ -3,5 +3,5 @@
 
 ## 1 How to set host name in Ubuntu 
 
-### # ## ## Ans : hostnamectl set-hostname master-node
-### # ## ##       hostnamectl
+ ### Ans : hostnamectl set-hostname master-node
+###      hostnamectl
