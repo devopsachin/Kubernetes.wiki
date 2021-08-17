@@ -1,7 +1,7 @@
-Welcome to the Kubernetes wiki!
+# Welcome to the Kubernetes wiki!
 
 
-1 How to set host name in Ubuntu 
+## 1 How to set host name in Ubuntu 
 
-Ans : hostnamectl set-hostname master-node
-      hostnamectl
+## Ans : hostnamectl set-hostname master-node
+##       hostnamectl
